@@ -18,7 +18,7 @@ class PlaySoundViewController: UIViewController {
     var stopTimer: Timer!
 
     enum ButtonType: Int {
-        case slow = 0, fast, chipmunk, vader, echo, reverb
+        case slow = 0, fast, chipmunk, vader, echo, reverb, original
     }
     
     @IBOutlet weak var snailButton: UIButton!
@@ -27,6 +27,9 @@ class PlaySoundViewController: UIViewController {
     @IBOutlet weak var vaderButton: UIButton!
     @IBOutlet weak var echoButton: UIButton!
     @IBOutlet weak var reverbButton: UIButton!
+    @IBOutlet weak var speedSlider: UISlider!
+    @IBOutlet weak var pitchSlider: UISlider!
+    @IBOutlet weak var originalButton: UIButton!
     @IBOutlet weak var stopButton: UIButton!
 
     override func viewDidLoad() {
@@ -40,19 +43,23 @@ class PlaySoundViewController: UIViewController {
     }
 
     @IBAction func playSoundForButton(_ sender: UIButton) {
+        let rate = speedSlider.value
+        let pitch = pitchSlider.value
         switch(ButtonType(rawValue: sender.tag)!) {
         case .slow:
-            playSound(rate: 0.5)
+            playSound(rate: 0.5 * rate, pitch: pitch)
         case .fast:
-            playSound(rate: 1.5)
+            playSound(rate: 1.5 * rate, pitch: pitch)
         case .chipmunk:
-            playSound(pitch: 1000)
+            playSound(rate: rate, pitch: pitch + 1000)
         case .vader:
-            playSound(pitch: -1000)
+            playSound(rate: rate, pitch: pitch - 1000)
         case .echo:
-            playSound(echo: true)
+            playSound(rate: rate, pitch: pitch, echo: true)
         case .reverb:
-            playSound(reverb: true)
+            playSound(rate: rate, pitch: pitch, reverb: true)
+        case .original:
+            playSound()
         }
 
         configureUI(.playing)

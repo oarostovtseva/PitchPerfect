@@ -72,20 +72,20 @@
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="fillEqually" translatesAutoresizingMaskIntoConstraints="NO" id="5Be-kz-JHc">
-                                <rect key="frame" x="16" y="88" width="382" height="694"/>
+                                <rect key="frame" x="16" y="88" width="382" height="624"/>
                                 <subviews>
                                     <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" translatesAutoresizingMaskIntoConstraints="NO" id="5Ke-wp-2oq">
-                                        <rect key="frame" x="0.0" y="0.0" width="382" height="231.5"/>
+                                        <rect key="frame" x="0.0" y="0.0" width="382" height="208"/>
                                         <subviews>
                                             <button opaque="NO" contentMode="scaleAspectFit" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="HwV-Lv-rf2" userLabel="Fast button">
-                                                <rect key="frame" x="0.0" y="0.0" width="191" height="231.5"/>
+                                                <rect key="frame" x="0.0" y="0.0" width="191" height="208"/>
                                                 <state key="normal" image="Fast"/>
                                                 <connections>
                                                     <action selector="playSoundForButton:" destination="Y0K-Vd-O5D" eventType="touchUpInside" id="V9v-Rl-8uF"/>
                                                 </connections>
                                             </button>
                                             <button opaque="NO" tag="1" contentMode="scaleAspectFit" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="GEF-AY-NfE" userLabel="Slow button">
-                                                <rect key="frame" x="191" y="0.0" width="191" height="231.5"/>
+                                                <rect key="frame" x="191" y="0.0" width="191" height="208"/>
                                                 <state key="normal" image="Slow"/>
                                                 <connections>
                                                     <action selector="playSoundForButton:" destination="Y0K-Vd-O5D" eventType="touchUpInside" id="JSL-Oy-Sqa"/>
@@ -94,17 +94,17 @@
                                         </subviews>
                                     </stackView>
                                     <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" translatesAutoresizingMaskIntoConstraints="NO" id="YaB-e8-O1f">
-                                        <rect key="frame" x="0.0" y="231.5" width="382" height="231"/>
+                                        <rect key="frame" x="0.0" y="208" width="382" height="208"/>
                                         <subviews>
                                             <button opaque="NO" tag="2" contentMode="scaleAspectFit" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="n4p-gJ-Vus" userLabel="High Pitch button">
-                                                <rect key="frame" x="0.0" y="0.0" width="191" height="231"/>
+                                                <rect key="frame" x="0.0" y="0.0" width="191" height="208"/>
                                                 <state key="normal" image="HighPitch"/>
                                                 <connections>
                                                     <action selector="playSoundForButton:" destination="Y0K-Vd-O5D" eventType="touchUpInside" id="pQu-Wa-WOm"/>
                                                 </connections>
                                             </button>
                                             <button opaque="NO" tag="3" contentMode="scaleAspectFit" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="4s5-WQ-Kyw" userLabel="Low Pitch button">
-                                                <rect key="frame" x="191" y="0.0" width="191" height="231"/>
+                                                <rect key="frame" x="191" y="0.0" width="191" height="208"/>
                                                 <state key="normal" image="LowPitch"/>
                                                 <connections>
                                                     <action selector="playSoundForButton:" destination="Y0K-Vd-O5D" eventType="touchUpInside" id="Qxn-QB-bil"/>
@@ -113,17 +113,17 @@
                                         </subviews>
                                     </stackView>
                                     <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" translatesAutoresizingMaskIntoConstraints="NO" id="L6C-MA-PLh">
-                                        <rect key="frame" x="0.0" y="462.5" width="382" height="231.5"/>
+                                        <rect key="frame" x="0.0" y="416" width="382" height="208"/>
                                         <subviews>
                                             <button opaque="NO" tag="4" contentMode="scaleAspectFit" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="d8l-rL-Stb" userLabel="Echo button">
-                                                <rect key="frame" x="0.0" y="0.0" width="191" height="231.5"/>
+                                                <rect key="frame" x="0.0" y="0.0" width="191" height="208"/>
                                                 <state key="normal" image="Echo"/>
                                                 <connections>
                                                     <action selector="playSoundForButton:" destination="Y0K-Vd-O5D" eventType="touchUpInside" id="sA9-Bt-jQi"/>
                                                 </connections>
                                             </button>
                                             <button opaque="NO" tag="5" contentMode="scaleAspectFit" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="wQX-yO-t8w" userLabel="Reverb button">
-                                                <rect key="frame" x="191" y="0.0" width="191" height="231.5"/>
+                                                <rect key="frame" x="191" y="0.0" width="191" height="208"/>
                                                 <state key="normal" image="Reverb"/>
                                                 <connections>
                                                     <action selector="playSoundForButton:" destination="Y0K-Vd-O5D" eventType="touchUpInside" id="yP3-R4-8Rc"/>
@@ -133,6 +133,43 @@
                                     </stackView>
                                 </subviews>
                             </stackView>
+                            <stackView opaque="NO" alignment="center" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="Spd-ro-001">
+                                <rect key="frame" x="16" y="712" width="382" height="31"/>
+                                <subviews>
+                                    <label opaque="NO" horizontalHuggingPriority="251" text="Speed" translatesAutoresizingMaskIntoConstraints="NO" id="Spd-lb-001">
+                                        <rect key="frame" x="0.0" y="5" width="56" height="21"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="56" id="Spd-wd-001"/>
+                                        </constraints>
+                                    </label>
+                                    <slider opaque="NO" value="1" minValue="0.5" maxValue="1.5" translatesAutoresizingMaskIntoConstraints="NO" id="Spd-sl-001">
+                                        <rect key="frame" x="66" y="0.0" width="318" height="32"/>
+                                        <accessibility key="accessibilityConfiguration" label="Speed"/>
+                                    </slider>
+                                </subviews>
+                            </stackView>
+                            <stackView opaque="NO" alignment="center" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="Pit-ro-001">
+                                <rect key="frame" x="16" y="751" width="382" height="31"/>
+                                <subviews>
+                                    <label opaque="NO" horizontalHuggingPriority="251" text="Pitch" translatesAutoresizingMaskIntoConstraints="NO" id="Pit-lb-001">
+                                        <rect key="frame" x="0.0" y="5" width="56" height="21"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="56" id="Pit-wd-001"/>
+                                        </constraints>
+                                    </label>
+                                    <slider opaque="NO" value="0" minValue="-1200" maxValue="1200" translatesAutoresizingMaskIntoConstraints="NO" id="Pit-sl-001">
+                                        <rect key="frame" x="66" y="0.0" width="318" height="32"/>
+                                        <accessibility key="accessibilityConfiguration" label="Pitch"/>
+                                    </slider>
+                                </subviews>
+                            </stackView>
+                            <button opaque="NO" tag="6" contentMode="scaleToFill" buttonType="system" translatesAutoresizingMaskIntoConstraints="NO" id="Org-bt-001">
+                                <rect key="frame" x="79" y="782" width="80" height="64"/>
+                                <state key="normal" title="Original"/>
+                                <connections>
+                                    <action selector="playSoundForButton:" destination="Y0K-Vd-O5D" eventType="touchUpInside" id="Org-ac-001"/>
+                                </connections>
+                            </button>
                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Wrj-dp-f4i" userLabel="Stop button">
                                 <rect key="frame" x="175" y="782" width="64" height="64"/>
                                 <constraints>
@@ -149,7 +186,17 @@
                         <constraints>
                             <constraint firstItem="5Be-kz-JHc" firstAttribute="leading" secondItem="MaW-ZL-9LA" secondAttribute="leading" constant="16" id="0Ab-SI-sC3"/>
                             <constraint firstItem="5Be-kz-JHc" firstAttribute="top" secondItem="MaW-ZL-9LA" secondAttribute="top" id="1ZD-M1-iD7"/>
-                            <constraint firstItem="5Be-kz-JHc" firstAttribute="bottom" secondItem="Wrj-dp-f4i" secondAttribute="top" id="5ia-a7-e2R"/>
+                            <constraint firstItem="5Be-kz-JHc" firstAttribute="bottom" secondItem="Spd-ro-001" secondAttribute="top" id="5ia-a7-e2R"/>
+                            <constraint firstItem="Spd-ro-001" firstAttribute="leading" secondItem="5Be-kz-JHc" secondAttribute="leading" id="Spd-le-001"/>
+                            <constraint firstItem="Spd-ro-001" firstAttribute="trailing" secondItem="5Be-kz-JHc" secondAttribute="trailing" id="Spd-tr-001"/>
+                            <constraint firstItem="Pit-ro-001" firstAttribute="leading" secondItem="5Be-kz-JHc" secondAttribute="leading" id="Pit-le-001"/>
+                            <constraint firstItem="Pit-ro-001" firstAttribute="trailing" secondItem="5Be-kz-JHc" secondAttribute="trailing" id="Pit-tr-001"/>
+                            <constraint firstItem="Pit-ro-001" firstAttribute="top" secondItem="Spd-ro-001" secondAttribute="bottom" constant="8" id="Pit-to-001"/>
+                            <constraint firstItem="Pit-ro-001" firstAttribute="bottom" secondItem="Wrj-dp-f4i" secondAttribute="top" id="Pit-bo-001"/>
+                            <constraint firstItem="Org-bt-001" firstAttribute="centerY" secondItem="Wrj-dp-f4i" secondAttribute="centerY" id="Org-cy-001"/>
+                            <constraint firstItem="Org-bt-001" firstAttribute="height" secondItem="Wrj-dp-f4i" secondAttribute="height" id="Org-ht-001"/>
+                            <constraint firstItem="Wrj-dp-f4i" firstAttribute="leading" secondItem="Org-bt-001" secondAttribute="trailing" constant="16" id="Org-tr-001"/>
+                            <constraint firstItem="Org-bt-001" firstAttribute="width" constant="80" id="Org-wd-001"/>
                             <constraint firstItem="Wrj-dp-f4i" firstAttribute="centerX" secondItem="MaW-ZL-9LA" secondAttribute="centerX" id="kVN-N5-E7F"/>
                             <constraint firstItem="MaW-ZL-9LA" firstAttribute="bottom" secondItem="Wrj-dp-f4i" secondAttribute="bottom" constant="16" id="nnK-s2-OtS"/>
                             <constraint firstItem="MaW-ZL-9LA" firstAttribute="trailing" secondItem="5Be-kz-JHc" secondAttribute="trailing" constant="16" id="oeF-Fz-dXx"/>
@@ -163,6 +210,9 @@
                         <outlet property="rabbitButton" destination="HwV-Lv-rf2" id="tkW-e1-0py"/>
                         <outlet property="reverbButton" destination="wQX-yO-t8w" id="vQM-L7-R8d"/>
                         <outlet property="snailButton" destination="GEF-AY-NfE" id="rJ1-K0-hRI"/>
+                        <outlet property="speedSlider" destination="Spd-sl-001" id="Spd-ou-001"/>
+                        <outlet property="pitchSlider" destination="Pit-sl-001" id="Pit-ou-001"/>
+                        <outlet property="originalButton" destination="Org-bt-001" id="Org-ou-001"/>
                         <outlet property="stopButton" destination="Wrj-dp-f4i" id="Va1-hq-mgM"/>
                         <outlet property="vaderButton" destination="4s5-WQ-Kyw" id="RC9-CO-vr8"/>
                     </connections>
